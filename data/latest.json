@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01 09:28:23",
+  "timestamp": "2027-01-01 17:59:27",
   "source": "https://www.ziyuanzu.com",
   "resources": [
     {
@@ -12,7 +12,7 @@
       "health": {
         "url": "https://360zy.com/api.php/provide/vod",
         "status_code": 200,
-        "response_time_ms": 1536.28,
+        "response_time_ms": 1249.36,
         "is_alive": true,
         "error": null
       }
@@ -27,7 +27,7 @@
       "health": {
         "url": "https://cj.yayazy.net/api.php/provide/vod",
         "status_code": 200,
-        "response_time_ms": 259.18,
+        "response_time_ms": 241.54,
         "is_alive": true,
         "error": null
       }
@@ -42,7 +42,7 @@
       "health": {
         "url": "https://api.guangsuapi.com/api.php/provide/vod",
         "status_code": 200,
-        "response_time_ms": 246.47,
+        "response_time_ms": 79.11,
         "is_alive": true,
         "error": null
       }
@@ -57,7 +57,7 @@
       "health": {
         "url": "https://tyyszyapi.com/api.php/provide/vod",
         "status_code": 200,
-        "response_time_ms": 217.89,
+        "response_time_ms": 207.86,
         "is_alive": true,
         "error": null
       }
@@ -72,7 +72,7 @@
       "health": {
         "url": "https://haohuazy.com/api.php/provide/vod",
         "status_code": 200,
-        "response_time_ms": 302.02,
+        "response_time_ms": 263.06,
         "is_alive": true,
         "error": null
       }
@@ -87,7 +87,7 @@
       "health": {
         "url": "https://jipinvip1.com/api.php/provide/vod",
         "status_code": 200,
-        "response_time_ms": 494.87,
+        "response_time_ms": 368.1,
         "is_alive": true,
         "error": null
       }
@@ -102,7 +102,7 @@
       "health": {
         "url": "https://api.wujinapi.me/api.php/provide/vod",
         "status_code": 200,
-        "response_time_ms": 219.07,
+        "response_time_ms": 134.21,
         "is_alive": true,
         "error": null
       }
@@ -117,7 +117,7 @@
       "health": {
         "url": "https://bfzyapi.com/api.php/provide/vod",
         "status_code": 200,
-        "response_time_ms": 525.32,
+        "response_time_ms": 397.81,
         "is_alive": true,
         "error": null
       }
@@ -132,7 +132,7 @@
       "health": {
         "url": "http://zuidazy.me/api.php/provide/vod",
         "status_code": 200,
-        "response_time_ms": 240.0,
+        "response_time_ms": 235.65,
         "is_alive": true,
         "error": null
       }
@@ -147,7 +147,7 @@
       "health": {
         "url": "https://jszyapi.com/api.php/provide/vod",
         "status_code": 200,
-        "response_time_ms": 151.75,
+        "response_time_ms": 99.52,
         "is_alive": true,
         "error": null
       }
@@ -162,7 +162,7 @@
       "health": {
         "url": "https://iqiyizyapi.com/api.php/provide/vod",
         "status_code": 200,
-        "response_time_ms": 1879.81,
+        "response_time_ms": 1681.96,
         "is_alive": true,
         "error": null
       }
@@ -177,7 +177,7 @@
       "health": {
         "url": "https://api.niuniuzy.me/api.php/provide/vod",
         "status_code": 200,
-        "response_time_ms": 249.71,
+        "response_time_ms": 313.72,
         "is_alive": true,
         "error": null
       }
@@ -192,7 +192,7 @@
       "health": {
         "url": "https://suonizy.net/api.php/provide/vod",
         "status_code": 200,
-        "response_time_ms": 273.7,
+        "response_time_ms": 279.77,
         "is_alive": true,
         "error": null
       }
@@ -207,7 +207,7 @@
       "health": {
         "url": "http://hongniuzy2.com/api.php/provide/vod",
         "status_code": 200,
-        "response_time_ms": 349.81,
+        "response_time_ms": 220.81,
         "is_alive": true,
         "error": null
       }
@@ -222,7 +222,7 @@
       "health": {
         "url": "https://mtzy5.com/api.php/provide/vod",
         "status_code": 200,
-        "response_time_ms": 1038.34,
+        "response_time_ms": 1118.36,
         "is_alive": true,
         "error": null
       }
@@ -237,7 +237,7 @@
       "health": {
         "url": "https://huyazy.net/api.php/provide/vod",
         "status_code": 200,
-        "response_time_ms": 663.65,
+        "response_time_ms": 159.3,
         "is_alive": true,
         "error": null
       }
@@ -267,7 +267,7 @@
       "health": {
         "url": "https://subocj.com/api.php/provide/vod",
         "status_code": 200,
-        "response_time_ms": 919.13,
+        "response_time_ms": 123.22,
         "is_alive": true,
         "error": null
       }
@@ -282,7 +282,7 @@
       "health": {
         "url": "https://www.suboziyuan.net/api.php/provide/vod",
         "status_code": 200,
-        "response_time_ms": 682.4,
+        "response_time_ms": 569.31,
         "is_alive": true,
         "error": null
       }
@@ -297,7 +297,7 @@
       "health": {
         "url": "https://jyzyapi.com/provide/vod",
         "status_code": 200,
-        "response_time_ms": 170.43,
+        "response_time_ms": 93.1,
         "is_alive": true,
         "error": null
       }
@@ -312,7 +312,7 @@
       "health": {
         "url": "https://155api.com/api.php/provide/vod",
         "status_code": 200,
-        "response_time_ms": 90.24,
+        "response_time_ms": 343.4,
         "is_alive": true,
         "error": null
       }
@@ -327,7 +327,7 @@
       "health": {
         "url": "https://ffzy5.tv/api.php/provide/vod",
         "status_code": 200,
-        "response_time_ms": 834.35,
+        "response_time_ms": 695.23,
         "is_alive": true,
         "error": null
       }
@@ -342,7 +342,7 @@
       "health": {
         "url": "https://p2100.net/api.php/provide/vod",
         "status_code": 403,
-        "response_time_ms": 81.06,
+        "response_time_ms": 83.85,
         "is_alive": false,
         "error": null
       }
@@ -357,7 +357,7 @@
       "health": {
         "url": "https://jkunzyapi.com/api.php/provide/vod",
         "status_code": 200,
-        "response_time_ms": 93.83,
+        "response_time_ms": 143.49,
         "is_alive": true,
         "error": null
       }
@@ -372,7 +372,7 @@
       "health": {
         "url": "https://www.mdzyapi.com/api.php/provide/vod",
         "status_code": 200,
-        "response_time_ms": 648.28,
+        "response_time_ms": 940.25,
         "is_alive": true,
         "error": null
       }
@@ -387,7 +387,7 @@
       "health": {
         "url": "https://lbapi9.com/api.php/provide/vod",
         "status_code": 200,
-        "response_time_ms": 986.41,
+        "response_time_ms": 997.4,
         "is_alive": true,
         "error": null
       }
@@ -402,7 +402,7 @@
       "health": {
         "url": "https://dadiapi.com/api.php",
         "status_code": 200,
-        "response_time_ms": 1043.65,
+        "response_time_ms": 888.98,
         "is_alive": true,
         "error": null
       }
@@ -417,7 +417,7 @@
       "health": {
         "url": "https://ikunzyapi.com/api.php/provide/vod",
         "status_code": 200,
-        "response_time_ms": 228.78,
+        "response_time_ms": 177.97,
         "is_alive": true,
         "error": null
       }
@@ -432,7 +432,7 @@
       "health": {
         "url": "https://apidanaizi.com/api.php/provide/vod",
         "status_code": 200,
-        "response_time_ms": 477.58,
+        "response_time_ms": 414.2,
         "is_alive": true,
         "error": null
       }
@@ -447,7 +447,7 @@
       "health": {
         "url": "https://aosikazy.com/api.php/provide/vod",
         "status_code": 200,
-        "response_time_ms": 374.44,
+        "response_time_ms": 302.01,
         "is_alive": true,
         "error": null
       }
@@ -462,7 +462,7 @@
       "health": {
         "url": "https://naixxzy.com/api.php/provide/vod",
         "status_code": 200,
-        "response_time_ms": 1697.71,
+        "response_time_ms": 1172.88,
         "is_alive": true,
         "error": null
       }
@@ -477,7 +477,7 @@
       "health": {
         "url": "https://api.xiaojizy.live/provide/vod",
         "status_code": 200,
-        "response_time_ms": 491.44,
+        "response_time_ms": 295.9,
         "is_alive": true,
         "error": null
       }
@@ -492,7 +492,7 @@
       "health": {
         "url": "https://thzy1.me/api.php/provide/vod",
         "status_code": 200,
-        "response_time_ms": 865.14,
+        "response_time_ms": 1311.48,
         "is_alive": true,
         "error": null
       }
@@ -507,7 +507,7 @@
       "health": {
         "url": "https://slapibf.com/api.php/provide/vod",
         "status_code": 200,
-        "response_time_ms": 361.29,
+        "response_time_ms": 332.76,
         "is_alive": true,
         "error": null
       }
@@ -522,7 +522,7 @@
       "health": {
         "url": "https://m3u8.apiyhzy.com/api.php/provide/vod",
         "status_code": 200,
-        "response_time_ms": 231.89,
+        "response_time_ms": 290.13,
         "is_alive": true,
         "error": null
       }
@@ -537,7 +537,7 @@
       "health": {
         "url": "https://xxavs.com/api.php/provide/vod",
         "status_code": 200,
-        "response_time_ms": 508.32,
+        "response_time_ms": 190.08,
         "is_alive": true,
         "error": null
       }
@@ -552,7 +552,7 @@
       "health": {
         "url": "https://api.ddapi.cc/api.php/provide/vod",
         "status_code": 200,
-        "response_time_ms": 378.68,
+        "response_time_ms": 443.72,
         "is_alive": true,
         "error": null
       }
@@ -567,7 +567,7 @@
       "health": {
         "url": "https://apiyutu.com/api.php/provide/vod",
         "status_code": 200,
-        "response_time_ms": 175.86,
+        "response_time_ms": 180.76,
         "is_alive": true,
         "error": null
       }
@@ -582,7 +582,7 @@
       "health": {
         "url": "http://fhapi9.com/api.php/provide/vod",
         "status_code": 200,
-        "response_time_ms": 607.85,
+        "response_time_ms": 521.26,
         "is_alive": true,
         "error": null
       }
@@ -597,7 +597,7 @@
       "health": {
         "url": "https://fqzy.me/api.php/provide/vod",
         "status_code": 200,
-        "response_time_ms": 1271.15,
+        "response_time_ms": 1214.22,
         "is_alive": true,
         "error": null
       }
@@ -612,7 +612,7 @@
       "health": {
         "url": "https://bhziyuan.com/api.php/provide/vod",
         "status_code": 200,
-        "response_time_ms": 744.59,
+        "response_time_ms": 537.39,
         "is_alive": true,
         "error": null
       }
@@ -627,7 +627,7 @@
       "health": {
         "url": "https://www.jingpinx.com/api.php/provide/vod",
         "status_code": 200,
-        "response_time_ms": 786.03,
+        "response_time_ms": 1000.91,
         "is_alive": true,
         "error": null
       }
@@ -642,7 +642,7 @@
       "health": {
         "url": "https://www.xxibaozyw.com/api.php/provide/vod",
         "status_code": 200,
-        "response_time_ms": 625.15,
+        "response_time_ms": 845.12,
         "is_alive": true,
         "error": null
       }
@@ -657,7 +657,7 @@
       "health": {
         "url": "https://apilsbzy1.com/api.php/provide/vod",
         "status_code": 200,
-        "response_time_ms": 306.69,
+        "response_time_ms": 281.89,
         "is_alive": true,
         "error": null
       }
@@ -672,7 +672,7 @@
       "health": {
         "url": "https://caiji.semaozy.net/inc/api.php",
         "status_code": 200,
-        "response_time_ms": 295.35,
+        "response_time_ms": 270.06,
         "is_alive": true,
         "error": null
       }
@@ -687,7 +687,7 @@
       "health": {
         "url": "https://api.vnzyz.com/api.php/provide/vod",
         "status_code": 200,
-        "response_time_ms": 237.17,
+        "response_time_ms": 172.77,
         "is_alive": true,
         "error": null
       }
@@ -702,7 +702,7 @@
       "health": {
         "url": "https://apilj.com/api.php/provide/vod",
         "status_code": 200,
-        "response_time_ms": 902.64,
+        "response_time_ms": 752.06,
         "is_alive": true,
         "error": null
       }
@@ -717,7 +717,7 @@
       "health": {
         "url": "https://www.xiangjiaozyw.com/api.php/provide/vod",
         "status_code": 200,
-        "response_time_ms": 633.57,
+        "response_time_ms": 874.55,
         "is_alive": true,
         "error": null
       }
@@ -732,7 +732,7 @@
       "health": {
         "url": "https://shayuapi.com/api.php/provide/vod",
         "status_code": 200,
-        "response_time_ms": 1070.19,
+        "response_time_ms": 849.08,
         "is_alive": true,
         "error": null
       }
@@ -747,7 +747,7 @@
       "health": {
         "url": "https://91md.me/api.php/provide/vod",
         "status_code": 200,
-        "response_time_ms": 214.15,
+        "response_time_ms": 556.26,
         "is_alive": true,
         "error": null
       }
@@ -762,7 +762,7 @@
       "health": {
         "url": "https://hsckzy888.com/api.php/provide/vod",
         "status_code": 200,
-        "response_time_ms": 199.09,
+        "response_time_ms": 256.54,
         "is_alive": true,
         "error": null
       }
@@ -777,7 +777,7 @@
       "health": {
         "url": "https://heiliaozyapi.com/api.php/provide/vod",
         "status_code": 200,
-        "response_time_ms": 854.04,
+        "response_time_ms": 1287.24,
         "is_alive": true,
         "error": null
       }
@@ -942,7 +942,7 @@
       "health": {
         "url": "https://api.apibdzy.com/api.php/provide/vod",
         "status_code": 200,
-        "response_time_ms": 263.12,
+        "response_time_ms": 180.93,
         "is_alive": true,
         "error": null
       }
@@ -957,7 +957,7 @@
       "health": {
         "url": "https://lovedan.net/api.php/provide/vod",
         "status_code": 403,
-        "response_time_ms": 86.22,
+        "response_time_ms": 86.99,
         "is_alive": false,
         "error": null
       }
@@ -987,7 +987,7 @@
       "health": {
         "url": "https://www.kxgav.com/api/json.php",
         "status_code": 429,
-        "response_time_ms": 257.36,
+        "response_time_ms": 228.4,
         "is_alive": false,
         "error": null
       }
@@ -1002,7 +1002,7 @@
       "health": {
         "url": "https://www.msnii.com/api/json.php",
         "status_code": 429,
-        "response_time_ms": 255.7,
+        "response_time_ms": 223.95,
         "is_alive": false,
         "error": null
       }
@@ -1017,7 +1017,7 @@
       "health": {
         "url": "https://api.douapi.cc/api.php/provide/vod",
         "status_code": 200,
-        "response_time_ms": 473.91,
+        "response_time_ms": 570.53,
         "is_alive": true,
         "error": null
       }
@@ -1032,7 +1032,7 @@
       "health": {
         "url": "https://www.pgxdy.com/api/json.php",
         "status_code": 429,
-        "response_time_ms": 287.51,
+        "response_time_ms": 646.13,
         "is_alive": false,
         "error": null
       }
@@ -1047,7 +1047,7 @@
       "health": {
         "url": "https://www.xrbsp.com/api/json.php",
         "status_code": 429,
-        "response_time_ms": 826.36,
+        "response_time_ms": 620.28,
         "is_alive": false,
         "error": null
       }
@@ -1062,7 +1062,7 @@
       "health": {
         "url": "https://www.gdlsp.com/api/json.php",
         "status_code": 429,
-        "response_time_ms": 334.02,
+        "response_time_ms": 644.29,
         "is_alive": false,
         "error": null
       }
@@ -1077,7 +1077,7 @@
       "health": {
         "url": "https://www.ziyuanzu.com/source/xinjipinziyuanzhan",
         "status_code": 500,
-        "response_time_ms": 420.35,
+        "response_time_ms": 197.94,
         "is_alive": false,
         "error": null
       }
@@ -1092,7 +1092,7 @@
       "health": {
         "url": "https://www.ziyuanzu.com/source/baofengziyuanzhan",
         "status_code": 500,
-        "response_time_ms": 287.54,
+        "response_time_ms": 148.62,
         "is_alive": false,
         "error": null
       }
@@ -1107,7 +1107,7 @@
       "health": {
         "url": "https://www.ziyuanzu.com/source/360ziyuanzhan",
         "status_code": 500,
-        "response_time_ms": 255.33,
+        "response_time_ms": 221.07,
         "is_alive": false,
         "error": null
       }
@@ -1122,7 +1122,7 @@
       "health": {
         "url": "https://www.ziyuanzu.com/source/haohuaziyuanzhan",
         "status_code": 500,
-        "response_time_ms": 247.39,
+        "response_time_ms": 128.86,
         "is_alive": false,
         "error": null
       }
@@ -1137,7 +1137,7 @@
       "health": {
         "url": "https://www.ziyuanzu.com/source/wujinziyuanzhan",
         "status_code": 500,
-        "response_time_ms": 253.1,
+        "response_time_ms": 137.18,
         "is_alive": false,
         "error": null
       }
@@ -1152,7 +1152,7 @@
       "health": {
         "url": "https://www.ziyuanzu.com/source/zuidaziyuanzhan",
         "status_code": 500,
-        "response_time_ms": 336.01,
+        "response_time_ms": 140.39,
         "is_alive": false,
         "error": null
       }
@@ -1167,7 +1167,7 @@
       "health": {
         "url": "https://www.ziyuanzu.com/source/niuniuziyuan",
         "status_code": 500,
-        "response_time_ms": 176.99,
+        "response_time_ms": 150.64,
         "is_alive": false,
         "error": null
       }
@@ -1182,7 +1182,7 @@
       "health": {
         "url": "https://www.ziyuanzu.com/source/hongniuziyuanzhan",
         "status_code": 500,
-        "response_time_ms": 185.07,
+        "response_time_ms": 255.29,
         "is_alive": false,
         "error": null
       }
@@ -1197,7 +1197,7 @@
       "health": {
         "url": "https://www.ziyuanzu.com/source/modouziyuanzhan",
         "status_code": 500,
-        "response_time_ms": 262.5,
+        "response_time_ms": 121.31,
         "is_alive": false,
         "error": null
       }
@@ -1212,7 +1212,7 @@
       "health": {
         "url": "https://www.ziyuanzu.com/source/lajiaoziyuanzhan",
         "status_code": 500,
-        "response_time_ms": 168.79,
+        "response_time_ms": 235.07,
         "is_alive": false,
         "error": null
       }
@@ -1227,7 +1227,7 @@
       "health": {
         "url": "https://www.ziyuanzu.com/source/naixiangxiangziyuanzhan",
         "status_code": 500,
-        "response_time_ms": 210.31,
+        "response_time_ms": 128.06,
         "is_alive": false,
         "error": null
       }
@@ -1242,7 +1242,7 @@
       "health": {
         "url": "https://www.ziyuanzu.com/source/yayaziyuanzhan",
         "status_code": 500,
-        "response_time_ms": 169.87,
+        "response_time_ms": 137.11,
         "is_alive": false,
         "error": null
       }
@@ -1257,7 +1257,7 @@
       "health": {
         "url": "https://www.ziyuanzu.com/source/tianyayingshiziyuanzhan",
         "status_code": 500,
-        "response_time_ms": 251.4,
+        "response_time_ms": 112.66,
         "is_alive": false,
         "error": null
       }
@@ -1272,7 +1272,7 @@
       "health": {
         "url": "https://www.ziyuanzu.com/source/jisuziyuanzhan",
         "status_code": 500,
-        "response_time_ms": 323.36,
+        "response_time_ms": 104.89,
         "is_alive": false,
         "error": null
       }
@@ -1287,7 +1287,7 @@
       "health": {
         "url": "https://www.ziyuanzu.com/source/aiqiyiziyuanzhan",
         "status_code": 500,
-        "response_time_ms": 156.65,
+        "response_time_ms": 134.27,
         "is_alive": false,
         "error": null
       }
@@ -1302,7 +1302,7 @@
       "health": {
         "url": "https://www.ziyuanzu.com/source/maoyanziyuan",
         "status_code": 500,
-        "response_time_ms": 153.49,
+        "response_time_ms": 213.48,
         "is_alive": false,
         "error": null
       }
@@ -1317,7 +1317,7 @@
       "health": {
         "url": "https://www.ziyuanzu.com/source/suonicaijizhan",
         "status_code": 500,
-        "response_time_ms": 179.82,
+        "response_time_ms": 142.52,
         "is_alive": false,
         "error": null
       }
@@ -1332,7 +1332,7 @@
       "health": {
         "url": "https://www.ziyuanzu.com/source/huyaziyuanzhan",
         "status_code": 500,
-        "response_time_ms": 328.75,
+        "response_time_ms": 110.27,
         "is_alive": false,
         "error": null
       }
@@ -1347,7 +1347,7 @@
       "health": {
         "url": "https://www.ziyuanzu.com/source/suboziyuanzhan",
         "status_code": 500,
-        "response_time_ms": 164.63,
+        "response_time_ms": 117.18,
         "is_alive": false,
         "error": null
       }
@@ -1362,7 +1362,7 @@
       "health": {
         "url": "https://www.ziyuanzu.com/source/jinyingziyuanzhan",
         "status_code": 500,
-        "response_time_ms": 181.68,
+        "response_time_ms": 152.72,
         "is_alive": false,
         "error": null
       }
